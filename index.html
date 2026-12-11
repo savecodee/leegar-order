@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>سليبر ٣٥٠ جنيه | توصيل مجاني والدفع عند الاستلام</title>
+<meta name="description" content="سليبر خفيف ومريح، ٣ ألوان، مقاسات ٣٧ إلى ٤٠، ٣٥٠ جنيه شامل التوصيل، الدفع عند الاستلام.">
+<meta property="og:title" content="سليبر بـ٣٥٠ جنيه والتوصيل علينا">
+<meta property="og:image" content="img/all.jpg">
+<style>
+:root{--bg:#0e0e10;--card:#18181c;--line:#2a2a31;--gold:#ffc828;--txt:#f4f4f6;--mut:#a7a7b2;--ok:#2ecc71}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;line-height:1.6;padding-bottom:84px}
+.wrap{max-width:520px;margin:0 auto;padding:0 16px}
+.top{background:var(--gold);color:#111;text-align:center;font-weight:800;padding:8px 10px;font-size:14px;overflow:hidden;white-space:nowrap}
+.top span{display:inline-block;animation:slide 14s linear infinite;padding-inline-start:100%}
+@keyframes slide{to{transform:translateX(100%)}}
+.hero{padding:18px 0 6px;text-align:center}
+.hero h1{font-size:30px;line-height:1.3;margin:8px 0 6px;font-weight:900}
+.hero h1 b{color:var(--gold)}
+.sub{color:var(--mut);margin:0 0 14px;font-size:15px}
+.stage{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.stage img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;transition:opacity .25s}
+.badge{position:absolute;top:12px;inset-inline-start:12px;background:var(--gold);color:#111;font-weight:900;border-radius:14px;padding:6px 12px;font-size:22px;box-shadow:0 4px 14px #0008}
+.badge small{display:block;font-size:11px;font-weight:700;margin-top:-4px}
+.thumbs{display:flex;gap:8px;margin:10px 0 0;overflow-x:auto;padding-bottom:4px}
+.thumbs img{width:64px;height:64px;border-radius:12px;object-fit:cover;border:2px solid transparent;opacity:.75;flex:none}
+.thumbs img.on{border-color:var(--gold);opacity:1}
+.colors{display:flex;gap:10px;justify-content:center;margin:14px 0}
+.c{flex:1;border:2px solid var(--line);background:var(--card);color:var(--txt);border-radius:16px;padding:10px 6px;font:inherit;font-weight:800;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px}
+.c i{width:26px;height:26px;border-radius:50%;border:2px solid #555;display:block}
+.c.on{border-color:var(--gold);background:#241f0b}
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+.perk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 12px;font-size:14px}
+.perk b{display:block;font-size:16px;margin-bottom:2px}
+h2{font-size:22px;margin:26px 0 10px}
+.feat{list-style:none;margin:0;padding:0}
+.feat li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.feat li b{color:var(--gold)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.gal img{width:100%;border-radius:16px;aspect-ratio:1/1;object-fit:cover}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;margin:10px 0 24px}
+label{display:block;font-weight:700;margin:12px 0 6px;font-size:14px}
+input,select,textarea{width:100%;background:#0f0f12;border:1.5px solid var(--line);border-radius:12px;color:var(--txt);padding:13px 12px;font:inherit;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sizes{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.s{border:1.5px solid var(--line);background:#0f0f12;color:var(--txt);border-radius:12px;padding:10px 0;font:inherit;font-weight:800;cursor:pointer}
+.s.on{background:var(--gold);color:#111;border-color:var(--gold)}
+.sum{background:#0f0f12;border:1px dashed #444;border-radius:14px;padding:12px 14px;margin:16px 0;font-size:15px}
+.sum div{display:flex;justify-content:space-between;margin:2px 0}
+.sum .t{font-size:18px;font-weight:900;color:var(--gold);border-top:1px solid #333;padding-top:8px;margin-top:6px}
+.btn{width:100%;border:0;border-radius:16px;background:var(--gold);color:#111;font:inherit;font-weight:900;font-size:19px;padding:15px;cursor:pointer}
+.btn:disabled{opacity:.6}
+.wa{display:block;text-align:center;margin-top:12px;color:var(--mut);text-decoration:none;font-size:14px}
+.wa b{color:var(--ok)}
+.err{color:#ff6b6b;font-size:13px;margin-top:6px;min-height:18px}
+.done{display:none;text-align:center;padding:28px 10px}
+.done h3{font-size:26px;margin:6px 0}
+.sticky{position:fixed;inset-inline:0;bottom:0;z-index:9;background:#0e0e10ee;backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.sticky a{display:block;max-width:520px;margin:0 auto;background:var(--gold);color:#111;text-align:center;text-decoration:none;font-weight:900;font-size:18px;border-radius:14px;padding:13px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.faq summary{font-weight:800;cursor:pointer}
+.faq p{margin:8px 0 0;color:var(--mut)}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:20px 0}
+</style>
+</head>
+<body>
+<div class="top"><span>🔥 ٣٥٠ جنيه بس شامل التوصيل - الدفع عند الاستلام - معاينة المنتج مع المندوب - مقاسات ٣٧ إلى ٤٠ - ٣ ألوان</span></div>
+
+<main class="wrap">
+<section class="hero">
+  <h1>السليبر بـ<b>٣٥٠ جنيه</b> والتوصيل علينا 👀</h1>
+  <p class="sub">خفيف، بيتغسل بسهولة، ونعله ماسك على الأرض</p>
+  <div class="stage">
+    <img id="main" src="https://leegar-slipper-350.surge.sh/img/all.jpg" alt="سليبر ٣ ألوان">
+    <div class="badge">٣٥٠ ج<small>للسليبر، شامل التوصيل</small></div>
+  </div>
+  <div class="thumbs" id="thumbs"></div>
+</section>
+
+<section>
+  <div class="colors" id="colors">
+    <button class="c on" data-c="white" type="button"><i style="background:#f4f4f2"></i>أبيض</button>
+    <button class="c" data-c="black" type="button"><i style="background:#111"></i>أسود</button>
+    <button class="c" data-c="beige" type="button"><i style="background:#d9b98a"></i>بيج</button>
+  </div>
+</section>
+
+<section class="perks">
+  <div class="perk"><b>🚚 توصيل مجاني</b>٣٥٠ ج شامل الشحن، والتوصيل خلال ٣ أيام</div>
+  <div class="perk"><b>💵 الدفع عند الاستلام</b>من غير أي مقدم</div>
+  <div class="perk"><b>📏 مقاسات ٣٧ إلى ٤٠</b>للرجالي والحريمي</div>
+  <div class="perk"><b>🎨 ٣ ألوان</b>أبيض، أسود، بيج</div>
+  <div class="perk"><b>🔍 معاينة المنتج مع المندوب</b>اتفرج على السليبر وقت الاستلام قبل ما تدفع</div>
+</section>
+
+<section>
+  <h2>ليه السليبر ده؟</h2>
+  <ul class="feat">
+    <li><b>خفيف ومرن:</b> خامة EVA خفيفة الوزن.</li>
+    <li><b>سهل التنضيف:</b> مقاوم للمية، يتغسل بسهولة ويفضل شكله.</li>
+    <li><b>نعل ماسك:</b> نعل بنقشة جريب للأسطح المختلفة.</li>
+    <li><b>لكل مكان:</b> البيت، البحر، والمشاوير.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>شوفه عن قرب</h2>
+  <div class="gal">
+    <img src="https://leegar-slipper-350.surge.sh/img/crate.jpg" alt="الألوان الثلاثة" loading="lazy">
+    <img src="https://leegar-slipper-350.surge.sh/img/sole.jpg" alt="النعل" loading="lazy">
+    <img src="https://leegar-slipper-350.surge.sh/img/hand3.jpg" alt="في اليد" loading="lazy">
+    <img src="https://leegar-slipper-350.surge.sh/img/black2.jpg" alt="أسود" loading="lazy">
+  </div>
+</section>
+
+<section id="order">
+  <h2>اطلب دلوقتي، وادفع لما يوصلك</h2>
+  <form id="f" novalidate>
+    <div id="formbox">
+      <label>اللون</label>
+      <div class="colors" id="fcolors" style="margin:0">
+        <button class="c on" data-c="white" type="button"><i style="background:#f4f4f2"></i>أبيض</button>
+        <button class="c" data-c="black" type="button"><i style="background:#111"></i>أسود</button>
+        <button class="c" data-c="beige" type="button"><i style="background:#d9b98a"></i>بيج</button>
+      </div>
+      <label>المقاس</label>
+      <div class="sizes" id="sizes"></div>
+      <label>عدد السليبرات</label>
+      <select id="qty"><option value="1">١</option><option value="2">٢</option><option value="3">٣</option></select>
+      <label for="name">الاسم</label>
+      <input id="name" autocomplete="name" placeholder="اسمك بالكامل">
+      <div class="row">
+        <div><label for="phone">رقم الموبايل</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx"></div>
+        <div><label for="gov">المحافظة</label><input id="gov" placeholder="مثال: الغربية"></div>
+      </div>
+      <label for="addr">العنوان بالتفصيل</label>
+      <textarea id="addr" rows="2" placeholder="الشارع، رقم العمارة، علامة مميزة"></textarea>
+      <div class="sum" id="sum"></div>
+      <div class="err" id="err"></div>
+      <button class="btn" id="go" type="submit">تأكيد الطلب 👟</button>
+      <a class="wa" id="wa" href="#" target="_blank" rel="noopener">أو اطلب على واتساب: <b>01142599152</b></a>
+    </div>
+    <div class="done" id="done">
+      <div style="font-size:54px">✅</div>
+      <h3>وصلنا طلبك!</h3>
+      <p>هنكلمك على رقمك لتأكيد الأوردر، وتدفع عند الاستلام.</p>
+      <p id="doneSum" style="color:var(--mut)"></p>
+    </div>
+  </form>
+</section>
+
+<section class="faq">
+  <h2>أسئلة سريعة</h2>
+  <details><summary>الدفع إزاي؟</summary><p>الدفع عند الاستلام فقط، من غير أي مقدم.</p></details>
+  <details><summary>التوصيل بكام؟</summary><p>سعر السليبر ٣٥٠ جنيه شامل التوصيل.</p></details>
+  <details><summary>المقاسات المتاحة؟</summary><p>من ٣٧ لحد ٤٠. ولو مش متأكد من مقاسك كلمنا على واتساب 01142599152.</p></details>
+  <details><summary>الألوان المتاحة؟</summary><p>أبيض، أسود، وبيج.</p></details>
+</section>
+<footer>Leegar</footer>
+</main>
+
+<div class="sticky"><a href="#order">اطلب دلوقتي، ٣٥٠ ج والتوصيل مجاني</a></div>
+
+<script>
+const IMG={white:['white1','white2','white3'],black:['black1','black2','black3'],beige:['beige1','beige2','beige3']};
+const NAME={white:'أبيض',black:'أسود',beige:'بيج'};
+const PRICE=350,PHONE_WA='201142599152';
+const ORDER_ENDPOINT='/api/order'; // same origin when hosted with the function; absolute URL if hosted elsewhere
+let color='white',size='',qty=1;
+const $=id=>document.getElementById(id);
+const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+function show(src){const m=$('main');m.style.opacity=.3;setTimeout(()=>{m.src=src;m.style.opacity=1},120)}
+function thumbs(){const t=$('thumbs');t.innerHTML='';IMG[color].forEach((k,i)=>{const im=new Image();im.src='img/'+k+'.jpg';im.alt=NAME[color];if(i===0)im.className='on';im.onclick=()=>{[...t.children].forEach(x=>x.classList.remove('on'));im.classList.add('on');show(im.src)};t.appendChild(im)})}
+function setColor(c){color=c;document.querySelectorAll('.c').forEach(b=>b.classList.toggle('on',b.dataset.c===c));thumbs();show('img/'+IMG[c][0]+'.jpg');sum()}
+document.querySelectorAll('.c').forEach(b=>b.onclick=()=>setColor(b.dataset.c));
+for(let s=37;s<=40;s++){const b=document.createElement('button');b.type='button';b.className='s';b.textContent=ar(s);b.onclick=()=>{size=String(s);[...$('sizes').children].forEach(x=>x.classList.toggle('on',x===b));sum();waLink()};$('sizes').appendChild(b)}
+$('qty').onchange=()=>{qty=+$('qty').value;sum()};
+function sum(){$('sum').innerHTML=`<div><span>سليبر ${NAME[color]}${size?' مقاس '+ar(size):''}</span><span>× ${ar(qty)}</span></div><div><span>التوصيل</span><span>مجاني</span></div><div class="t"><span>الإجمالي (عند الاستلام)</span><span>${ar(PRICE*qty)} ج</span></div>`;waLink()}
+function waLink(){const t=`عاوز أطلب ${qty} سليبر ${NAME[color]}${size?' مقاس '+size:''}`;$('wa').href='https://wa.me/'+PHONE_WA+'?text='+encodeURIComponent(t)}
+thumbs();sum();
+$('f').addEventListener('submit',async e=>{
+  e.preventDefault();$('err').textContent='';
+  const name=$('name').value.trim(),phone=$('phone').value.trim().replace(/[\s-]/g,''),gov=$('gov').value.trim(),addr=$('addr').value.trim();
+  if(!size){$('err').textContent='اختار المقاس';return}
+  if(name.length<3){$('err').textContent='اكتب اسمك';return}
+  if(!/^(\+?20|0)?1[0125]\d{8}$/.test(phone)){$('err').textContent='رقم الموبايل غير صحيح';return}
+  if(!gov){$('err').textContent='اكتب المحافظة';return}
+  if(addr.length<6){$('err').textContent='اكتب العنوان بالتفصيل';return}
+  const btn=$('go');btn.disabled=true;btn.textContent='جاري الإرسال...';
+  const text=`🛒 طلب جديد: سليبر ٣٥٠ ج (Leegar)\n\n👟 اللون: ${NAME[color]}\n📏 المقاس: ${size}\n🔢 عدد السليبرات: ${qty}\n💰 الإجمالي: ${PRICE*qty} ج (شامل التوصيل، دفع عند الاستلام)\n\n👤 الاسم: ${name}\n📞 الموبايل: ${phone}\n📍 المحافظة: ${gov}\n🏠 العنوان: ${addr}`;
+  try{
+    const r=await fetch(ORDER_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,phone,gov,addr,size,color,qty})});
+    const j=await r.json();if(!j.ok)throw new Error(j.description||'fail');
+    $('formbox').style.display='none';$('done').style.display='block';
+    $('doneSum').textContent=`${qty} سليبر ${NAME[color]} مقاس ${size}`;
+    window.scrollTo({top:$('order').offsetTop-20,behavior:'smooth'});
+  }catch(err){btn.disabled=false;btn.textContent='تأكيد الطلب 👟';$('err').textContent='حصلت مشكلة في الإرسال. جرّب تاني أو اطلب على واتساب 01142599152'}
+});
+</script>
+</body>
+</html>
